@@ -11,3 +11,22 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.nav-link{
+  color: azure;
+  font-size: larger;
+  font-weight: 200;
+}
+.card{
+  background-color: #1f226b;
+  border-color: white;
+  color: aliceblue;
+}
+
+.badge{
+  background-color: black;
+  color: white;
+}
+
+.source{
+  color: lightgray;
+}
